@@ -1,13 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Don't forget to connect the CSS file -->
-  <title>Library</title>
+  <title>Library = Bibliotek</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <h1>Library</h1>
-  <!-- Don't forget to connect the JavaScript file -->
+  <header>
+    <h1>Biblioteket!</h1>
+    <div class="controls">
+
+
+      <select id="genre-filter">
+        <option value="all">Alla genrer</option>
+        <option value="Fiction">Fiction</option>
+        <option value="Fantasy">Fantasy</option>
+        <option value="Science Fiction">Science Fiction</option>
+        <option value="Mystery">Mysterium</option>
+        <option value="Horror">Skräck</option>
+        <option value="Adventure">Äventyr</option>
+        <option value="Dystopian">Dystopier</option>
+      </select>
+
+      <select id="sort-books">
+        <option value="year-desc">År (Senast utgiven)</option>
+        <option value="year-asc">Årtal (Äldst)</option>
+        <option value="rating-desc">Betyg (Högsta betyg)</option>
+        <option value="title-asc">Titel (A → Ö)</option>
+        <option value="title-desc">Titel (Ö → A)</option>
+      </select>
+
+      <input type="text" id="search-bar" placeholder="Sök författare eller titel..">
+
+      <button id="random-book">Ge mig boktips!</button>
+    </div>
+
+  </header>
+
+  <section id="random-book-container"></section>
+  <section id="book-list"></section>
+
+  <script src="script.js"></script>
+
 </body>
+
 </html>
